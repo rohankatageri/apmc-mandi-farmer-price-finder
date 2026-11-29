@@ -6,6 +6,19 @@ st.set_page_config(
     page_title="APMC Farmer Price Finder", page_icon="🌾", layout="wide"
 )
 
+# Hide top toolbar, Fork icon, and footer
+st.markdown(
+    """
+    <style>
+    [data-testid="stToolbar"] {display: none !important;}
+    header[data-testid="stHeader"] {display: none !important;}
+    #MainMenu {visibility: hidden !important;}
+    footer {visibility: hidden !important;}
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 # 1. Load data from SQLite database using SQL
 conn = sqlite3.connect("apmc.db")
 df = pd.read_sql_query("SELECT * FROM daily_prices", conn)
@@ -124,3 +137,4 @@ with right_col:
           f"⚠️ Transport cost exceeds extra gain by **₹{abs(net_extra):,.0f}**."
           " Consider a closer APMC."
       )
+
