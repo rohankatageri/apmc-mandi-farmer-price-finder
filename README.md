@@ -1,4 +1,5 @@
 # 🌾 APMC Farmer Mandi Price Finder
+* `This is Link=` https://apmc-mandi-farmer-price-finder-edugy342a5yaaeekvpfatr.streamlit.app/
 
 An end-to-end data analytics web application and BI dashboard built to help Indian farmers find the highest-paying APMC wholesale mandi for their vegetables, track 7-day price trends, and calculate net extra earnings after transport costs.
 
@@ -24,3 +25,4 @@ An end-to-end data analytics web application and BI dashboard built to help Indi
 * `queries.sql` — Analytical SQL queries for mandi ranking and weekly volatility.
 * `app.py` — Interactive Streamlit web app for farmers.
 * `APMC_Farmer_Dashboard.pbix` — Power BI report with DAX KPIs and state/market comparisons.
+
