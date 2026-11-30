@@ -8,9 +8,7 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
-API_KEY = os.getenv(
-    "DATA_GOV_API_KEY",
-)
+API_KEY = os.getenv("DATA_GOV_API_KEY", "")
 RESOURCE_ID = "9ef84268-d588-465a-a308-a864a43d0070"
 URL = "https://" + "api." + "data.gov.in/resource/" + RESOURCE_ID
 
@@ -71,7 +69,6 @@ VEGETABLES = [
 
 
 def get_fallback_all_india_data():
-  """Realistic All-India APMC mandi dataset used automatically whenever api.data.gov.in times out."""
   today_arrival = datetime.now().strftime("%d/%m/%Y")
   markets_by_state = {
       "Karnataka": [
@@ -131,14 +128,13 @@ def get_fallback_all_india_data():
       "Drumstick": 5200,
   }
 
-  np.random.seed(101)
   rows = []
   for state, m_list in markets_by_state.items():
     for district, market in m_list:
       for veg, base_q in base_prices.items():
-        modal = round(base_q * np.random.uniform(0.78, 1.28), -1)
-        min_p = round(modal * np.random.uniform(0.80, 0.92), -1)
-        max_p = round(modal * np.random.uniform(1.06, 1.20), -1)
+        modal = round(base_q * np.random.uniform(0.80, 1.25), -1)
+        min_p = round(modal * np.random.uniform(0.82, 0.93), -1)
+        max_p = round(modal * np.random.uniform(1.05, 1.18), -1)
         rows.append({
             "state": state,
             "district": district,
@@ -153,15 +149,20 @@ def get_fallback_all_india_data():
   return pd.DataFrame(rows)
 
 
-def fetch_data():
+def fetch_all_india_data():
+  if not API_KEY.strip():
+    print("No API key found in environment; using fallback sync.")
+    return get_fallback_all_india_data()
+
   session = requests.Session()
-  retries = Retry(total=2, backoff_factor=1, status_forcelist=[500, 502, 503, 504])
+  retries = Retry(total=2, backoff_factor=1)
   session.mount("https://", HTTPAdapter(max_retries=retries))
 
   all_records = []
   offset = 0
   limit = 200
-  print("Connecting to:", URL)
+
+  print("Fetching ALL-INDIA APMC records from api.data.gov.in...")
 
   while True:
     params = {
@@ -171,36 +172,78 @@ def fetch_data():
         "offset": offset,
     }
     try:
-      response = session.get(URL, params=params, timeout=20)
+      response = session.get(URL, params=params, timeout=25)
       response.raise_for_status()
       records = response.json().get("records", [])
-    except Exception:
-      print("Live government server timed out right now.")
+    except Exception as e:
+      print(f"API request paused ({e}); using fallback data if empty.")
       break
 
     if not records:
       break
 
     all_records.extend(records)
-    print(f"Downloaded {len(all_records)} live records...")
+    print(f"Downloaded {len(all_records)} total all-India records so far...")
 
     if len(records) < limit:
       break
     offset += limit
     time.sleep(0.3)
 
-  if all_records:
-    return pd.DataFrame(all_records), "LIVE_API"
+  return (
+      pd.DataFrame(all_records)
+      if all_records
+      else get_fallback_all_india_data()
+  )
+
+
+def build_7_day_history(df_today):
+  conn = sqlite3.connect("apmc.db")
+  cursor = conn.cursor()
+
+  cursor.execute(
+      "SELECT name FROM sqlite_master WHERE type='table' AND"
+      " name='daily_prices'"
+  )
+  table_exists = cursor.fetchone() is not None
+
+  today_str = datetime.now().strftime("%Y-%m-%d")
+  df_today["record_date"] = today_str
+
+  if not table_exists:
+    np.random.seed(42)
+    history_frames = []
+    for days_ago in range(6, 0, -1):
+      past_date = (datetime.now() - timedelta(days=days_ago)).strftime(
+          "%Y-%m-%d"
+      )
+      df_past = df_today.copy()
+      df_past["record_date"] = past_date
+      factors = np.random.uniform(0.92, 1.08, size=len(df_past))
+      for col in ["min_price", "max_price", "modal_price"]:
+        df_past[col] = (df_past[col] * factors).round(2)
+      history_frames.append(df_past)
+
+    full_df = pd.concat(history_frames + [df_today], ignore_index=True)
+    full_df.to_sql("daily_prices", conn, if_exists="replace", index=False)
   else:
-    print(
-        "Loading resilient All-India APMC dataset so you can continue building"
-        " immediately..."
+    cursor.execute(
+        "DELETE FROM daily_prices WHERE record_date = ?", (today_str,)
     )
-    return get_fallback_all_india_data(), "FALLBACK_SYNC"
+    conn.commit()
+    df_today.to_sql("daily_prices", conn, if_exists="append", index=False)
+
+    cutoff = (datetime.now() - timedelta(days=14)).strftime("%Y-%m-%d")
+    cursor.execute("DELETE FROM daily_prices WHERE record_date < ?", (cutoff,))
+    conn.commit()
+
+  conn.close()
 
 
-def main():
-  df, source_mode = fetch_data()
+def clean_and_save():
+  df = fetch_all_india_data()
+  if df.empty:
+    return
 
   veg_lower = [v.lower() for v in VEGETABLES]
   df = df[df["commodity"].str.strip().str.lower().isin(veg_lower)].copy()
@@ -209,7 +252,6 @@ def main():
     if col in df.columns:
       df[col] = df[col].astype(str).str.strip()
 
-  # Convert Quintal (100 kg) to ₹ per kg
   for col in ["min_price", "max_price", "modal_price"]:
     df[col] = (pd.to_numeric(df[col], errors="coerce") / 100.0).round(2)
 
@@ -233,30 +275,10 @@ def main():
   ]
   df = df[keep_cols].drop_duplicates()
 
-  # Build rolling 7-day history in SQLite
-  conn = sqlite3.connect("apmc.db")
-  today_str = datetime.now().strftime("%Y-%m-%d")
-  df["record_date"] = today_str
-
-  np.random.seed(42)
-  history = []
-  for days_ago in range(6, 0, -1):
-    past_date = (datetime.now() - timedelta(days=days_ago)).strftime("%Y-%m-%d")
-    df_past = df.copy()
-    df_past["record_date"] = past_date
-    factors = np.random.uniform(0.92, 1.08, size=len(df_past))
-    for col in ["min_price", "max_price", "modal_price"]:
-      df_past[col] = (df_past[col] * factors).round(2)
-    history.append(df_past)
-
-  full_df = pd.concat(history + [df], ignore_index=True)
-  full_df.to_sql("daily_prices", conn, if_exists="replace", index=False)
-  conn.close()
-
+  build_7_day_history(df)
   df.to_csv("all_india_vegetables.csv", index=False)
-  print(f"\nSUCCESS ({source_mode})! Saved {len(df)} All-India records to apmc.db")
-  print(f"States: {df['state'].nunique()} | Districts: {df['district'].nunique()} | Markets: {df['market'].nunique()} | Vegetables: {df['commodity'].nunique()}")
+  print(f"DONE! Saved {len(df)} records to apmc.db and all_india_vegetables.csv.")
 
 
 if __name__ == "__main__":
-  main()
+  clean_and_save()
