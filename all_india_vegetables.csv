@@ -1,365 +1,365 @@
 state,district,market,commodity,variety,arrival_date,min_price,max_price,modal_price,record_date
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Local / Hybrid,24/12/2026,17.3,23.8,20.7,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Onion,Local / Hybrid,24/12/2026,31.7,41.4,37.3,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Potato,Local / Hybrid,24/12/2026,23.9,33.3,29.0,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Brinjal,Local / Hybrid,24/12/2026,21.4,28.4,24.6,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,27.9,36.3,34.0,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Cabbage,Local / Hybrid,24/12/2026,18.1,21.8,20.4,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Carrot,Local / Hybrid,24/12/2026,34.2,43.2,40.4,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Green Chilli,Local / Hybrid,24/12/2026,28.9,36.5,34.6,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Capsicum,Local / Hybrid,24/12/2026,34.3,42.7,37.5,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Cauliflower,Local / Hybrid,24/12/2026,26.9,32.7,30.7,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Beans,Local / Hybrid,24/12/2026,39.0,53.5,45.6,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Garlic,Local / Hybrid,24/12/2026,113.3,137.8,130.3,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Ginger(Green),Local / Hybrid,24/12/2026,49.7,68.0,58.0,2026-12-24
-Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Drumstick,Local / Hybrid,24/12/2026,56.3,69.0,62.0,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Tomato,Local / Hybrid,24/12/2026,23.9,31.2,26.6,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Onion,Local / Hybrid,24/12/2026,29.2,39.2,35.6,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Potato,Local / Hybrid,24/12/2026,21.0,25.9,24.2,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Brinjal,Local / Hybrid,24/12/2026,24.6,30.4,27.3,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,38.2,48.5,42.8,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Cabbage,Local / Hybrid,24/12/2026,14.1,19.2,17.0,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Carrot,Local / Hybrid,24/12/2026,26.6,36.1,32.0,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Green Chilli,Local / Hybrid,24/12/2026,43.3,55.7,48.1,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Capsicum,Local / Hybrid,24/12/2026,34.8,45.1,39.0,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Cauliflower,Local / Hybrid,24/12/2026,25.2,31.5,27.7,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Beans,Local / Hybrid,24/12/2026,51.7,65.7,57.3,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Garlic,Local / Hybrid,24/12/2026,115.8,150.6,136.7,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Ginger(Green),Local / Hybrid,24/12/2026,70.1,95.5,81.0,2026-12-24
-Karnataka,Bangalore,Yeshwanthapura,Drumstick,Local / Hybrid,24/12/2026,47.6,64.3,58.0,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Tomato,Local / Hybrid,24/12/2026,20.9,24.8,22.8,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Onion,Local / Hybrid,24/12/2026,31.4,36.2,33.9,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Potato,Local / Hybrid,24/12/2026,27.2,33.3,29.7,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Brinjal,Local / Hybrid,24/12/2026,20.6,28.1,23.8,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,28.1,37.3,32.2,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Cabbage,Local / Hybrid,24/12/2026,14.6,17.5,16.0,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Carrot,Local / Hybrid,24/12/2026,36.7,47.9,41.5,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Green Chilli,Local / Hybrid,24/12/2026,33.1,42.2,39.3,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Capsicum,Local / Hybrid,24/12/2026,45.8,57.8,54.2,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Cauliflower,Local / Hybrid,24/12/2026,22.4,28.5,25.9,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Beans,Local / Hybrid,24/12/2026,43.0,53.4,47.4,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Garlic,Local / Hybrid,24/12/2026,123.4,154.7,140.8,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Ginger(Green),Local / Hybrid,24/12/2026,60.1,74.4,64.7,2026-12-24
-Karnataka,Belgaum,Belgaum APMC,Drumstick,Local / Hybrid,24/12/2026,53.5,67.6,57.6,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Tomato,Local / Hybrid,24/12/2026,23.1,31.6,27.4,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Onion,Local / Hybrid,24/12/2026,27.8,36.1,32.3,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Potato,Local / Hybrid,24/12/2026,21.0,24.8,22.7,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Brinjal,Local / Hybrid,24/12/2026,29.5,37.2,32.6,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,38.2,49.4,44.0,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Cabbage,Local / Hybrid,24/12/2026,19.6,26.9,23.2,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Carrot,Local / Hybrid,24/12/2026,37.0,46.3,40.7,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Green Chilli,Local / Hybrid,24/12/2026,37.3,49.6,42.1,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Capsicum,Local / Hybrid,24/12/2026,32.5,41.7,38.8,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Cauliflower,Local / Hybrid,24/12/2026,20.4,26.4,24.0,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Beans,Local / Hybrid,24/12/2026,35.0,48.9,41.8,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Garlic,Local / Hybrid,24/12/2026,121.4,150.6,143.1,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Ginger(Green),Local / Hybrid,24/12/2026,64.6,79.7,74.8,2026-12-24
-Karnataka,Belgaum,Chikodi APMC,Drumstick,Local / Hybrid,24/12/2026,39.8,50.1,44.9,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Tomato,Local / Hybrid,24/12/2026,23.8,30.5,26.6,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Onion,Local / Hybrid,24/12/2026,32.5,41.1,35.0,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Potato,Local / Hybrid,24/12/2026,25.6,31.4,29.2,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Brinjal,Local / Hybrid,24/12/2026,25.1,30.4,28.7,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,32.8,42.4,37.5,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Cabbage,Local / Hybrid,24/12/2026,19.2,23.7,21.6,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Carrot,Local / Hybrid,24/12/2026,34.3,43.7,38.5,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Green Chilli,Local / Hybrid,24/12/2026,30.1,38.8,33.8,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Capsicum,Local / Hybrid,24/12/2026,45.9,59.3,53.1,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Cauliflower,Local / Hybrid,24/12/2026,25.1,32.6,29.3,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Beans,Local / Hybrid,24/12/2026,50.6,66.1,56.2,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Garlic,Local / Hybrid,24/12/2026,102.0,130.2,123.2,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Ginger(Green),Local / Hybrid,24/12/2026,64.9,87.8,77.5,2026-12-24
-Karnataka,Hubli,Hubli (Amargol),Drumstick,Local / Hybrid,24/12/2026,40.1,54.8,48.4,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Tomato,Local / Hybrid,24/12/2026,22.2,28.1,26.0,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Onion,Local / Hybrid,24/12/2026,28.9,34.6,32.3,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Potato,Local / Hybrid,24/12/2026,25.8,32.5,29.7,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Brinjal,Local / Hybrid,24/12/2026,26.6,32.8,30.2,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,33.6,41.4,37.6,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Cabbage,Local / Hybrid,24/12/2026,18.6,23.9,20.8,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Carrot,Local / Hybrid,24/12/2026,30.2,34.5,32.6,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Green Chilli,Local / Hybrid,24/12/2026,46.8,61.5,52.2,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Capsicum,Local / Hybrid,24/12/2026,50.5,60.9,56.0,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Cauliflower,Local / Hybrid,24/12/2026,26.7,35.6,31.2,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Beans,Local / Hybrid,24/12/2026,44.7,61.5,52.3,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Garlic,Local / Hybrid,24/12/2026,97.7,111.7,106.3,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Ginger(Green),Local / Hybrid,24/12/2026,68.3,85.3,80.0,2026-12-24
-Karnataka,Mysore,Mysore (Bandipalya),Drumstick,Local / Hybrid,24/12/2026,39.1,49.3,43.6,2026-12-24
-Karnataka,Kolar,Kolar APMC,Tomato,Local / Hybrid,24/12/2026,21.4,27.6,23.9,2026-12-24
-Karnataka,Kolar,Kolar APMC,Onion,Local / Hybrid,24/12/2026,27.9,32.8,31.2,2026-12-24
-Karnataka,Kolar,Kolar APMC,Potato,Local / Hybrid,24/12/2026,22.4,27.5,24.5,2026-12-24
-Karnataka,Kolar,Kolar APMC,Brinjal,Local / Hybrid,24/12/2026,27.4,33.4,31.2,2026-12-24
-Karnataka,Kolar,Kolar APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,25.6,34.0,31.0,2026-12-24
-Karnataka,Kolar,Kolar APMC,Cabbage,Local / Hybrid,24/12/2026,17.2,23.5,19.9,2026-12-24
-Karnataka,Kolar,Kolar APMC,Carrot,Local / Hybrid,24/12/2026,34.5,47.1,41.3,2026-12-24
-Karnataka,Kolar,Kolar APMC,Green Chilli,Local / Hybrid,24/12/2026,36.5,45.7,42.4,2026-12-24
-Karnataka,Kolar,Kolar APMC,Capsicum,Local / Hybrid,24/12/2026,40.1,47.9,45.0,2026-12-24
-Karnataka,Kolar,Kolar APMC,Cauliflower,Local / Hybrid,24/12/2026,26.4,31.9,28.5,2026-12-24
-Karnataka,Kolar,Kolar APMC,Beans,Local / Hybrid,24/12/2026,39.1,54.4,46.2,2026-12-24
-Karnataka,Kolar,Kolar APMC,Garlic,Local / Hybrid,24/12/2026,121.3,151.9,141.6,2026-12-24
-Karnataka,Kolar,Kolar APMC,Ginger(Green),Local / Hybrid,24/12/2026,66.8,82.7,77.2,2026-12-24
-Karnataka,Kolar,Kolar APMC,Drumstick,Local / Hybrid,24/12/2026,44.3,60.7,53.7,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Tomato,Local / Hybrid,24/12/2026,17.6,23.8,20.6,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Onion,Local / Hybrid,24/12/2026,28.4,35.5,32.0,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Potato,Local / Hybrid,24/12/2026,27.0,34.3,30.4,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Brinjal,Local / Hybrid,24/12/2026,21.9,25.8,24.3,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,37.5,49.4,44.7,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Cabbage,Local / Hybrid,24/12/2026,14.0,18.4,15.9,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Carrot,Local / Hybrid,24/12/2026,24.3,30.8,27.7,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Green Chilli,Local / Hybrid,24/12/2026,37.9,48.2,41.8,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Capsicum,Local / Hybrid,24/12/2026,41.2,50.1,45.2,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Cauliflower,Local / Hybrid,24/12/2026,25.7,32.7,30.4,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Beans,Local / Hybrid,24/12/2026,39.0,48.5,43.4,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Garlic,Local / Hybrid,24/12/2026,105.0,132.5,124.1,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Ginger(Green),Local / Hybrid,24/12/2026,73.1,92.0,83.7,2026-12-24
-Karnataka,Shimoga,Shimoga APMC,Drumstick,Local / Hybrid,24/12/2026,48.2,58.0,54.9,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Tomato,Local / Hybrid,24/12/2026,24.6,34.5,29.3,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Onion,Local / Hybrid,24/12/2026,31.6,40.0,34.6,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Potato,Local / Hybrid,24/12/2026,17.3,23.9,20.7,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Brinjal,Local / Hybrid,24/12/2026,28.1,39.4,33.4,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,31.1,38.9,35.2,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Cabbage,Local / Hybrid,24/12/2026,20.7,25.4,22.4,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Carrot,Local / Hybrid,24/12/2026,34.7,44.4,41.8,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Green Chilli,Local / Hybrid,24/12/2026,40.9,51.8,46.4,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Capsicum,Local / Hybrid,24/12/2026,41.7,55.1,50.0,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Cauliflower,Local / Hybrid,24/12/2026,25.8,33.3,31.0,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Beans,Local / Hybrid,24/12/2026,38.5,51.5,46.5,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Garlic,Local / Hybrid,24/12/2026,130.3,163.9,143.7,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Ginger(Green),Local / Hybrid,24/12/2026,67.9,84.5,78.5,2026-12-24
-Maharashtra,Pune,Pune (Gultekdi),Drumstick,Local / Hybrid,24/12/2026,50.2,58.0,54.9,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Tomato,Local / Hybrid,24/12/2026,23.1,27.9,26.1,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Onion,Local / Hybrid,24/12/2026,20.8,26.1,24.8,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Potato,Local / Hybrid,24/12/2026,28.5,36.4,31.0,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Brinjal,Local / Hybrid,24/12/2026,21.6,26.2,23.8,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,27.3,32.1,29.7,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Cabbage,Local / Hybrid,24/12/2026,16.5,22.5,20.1,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Carrot,Local / Hybrid,24/12/2026,35.9,44.9,40.0,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Green Chilli,Local / Hybrid,24/12/2026,41.7,52.1,45.3,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Capsicum,Local / Hybrid,24/12/2026,35.5,48.8,43.0,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Cauliflower,Local / Hybrid,24/12/2026,25.6,32.2,30.1,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Beans,Local / Hybrid,24/12/2026,45.8,56.7,49.7,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Garlic,Local / Hybrid,24/12/2026,96.6,130.3,113.6,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Ginger(Green),Local / Hybrid,24/12/2026,69.2,90.0,84.0,2026-12-24
-Maharashtra,Nashik,Lasalgaon APMC,Drumstick,Local / Hybrid,24/12/2026,53.2,65.0,59.9,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Tomato,Local / Hybrid,24/12/2026,22.0,30.5,26.8,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Onion,Local / Hybrid,24/12/2026,27.2,35.1,31.1,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Potato,Local / Hybrid,24/12/2026,25.9,31.4,28.4,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Brinjal,Local / Hybrid,24/12/2026,22.5,32.1,27.4,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,30.6,39.1,34.1,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Cabbage,Local / Hybrid,24/12/2026,18.8,24.6,21.3,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Carrot,Local / Hybrid,24/12/2026,26.1,34.8,31.7,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Green Chilli,Local / Hybrid,24/12/2026,40.7,51.7,47.2,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Capsicum,Local / Hybrid,24/12/2026,43.8,54.0,48.0,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Cauliflower,Local / Hybrid,24/12/2026,23.6,29.6,25.7,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Beans,Local / Hybrid,24/12/2026,40.2,48.5,44.8,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Garlic,Local / Hybrid,24/12/2026,97.0,132.1,112.6,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Ginger(Green),Local / Hybrid,24/12/2026,52.7,67.7,58.6,2026-12-24
-Maharashtra,Nashik,Pimpalgaon APMC,Drumstick,Local / Hybrid,24/12/2026,35.6,48.4,41.7,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Tomato,Local / Hybrid,24/12/2026,25.9,33.0,29.1,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Onion,Local / Hybrid,24/12/2026,24.8,30.5,28.6,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Potato,Local / Hybrid,24/12/2026,26.4,31.1,29.2,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Brinjal,Local / Hybrid,24/12/2026,31.2,39.3,33.6,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,25.3,33.2,30.8,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Cabbage,Local / Hybrid,24/12/2026,16.2,19.6,18.3,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Carrot,Local / Hybrid,24/12/2026,28.3,32.4,30.7,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Green Chilli,Local / Hybrid,24/12/2026,29.4,39.6,34.9,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Capsicum,Local / Hybrid,24/12/2026,37.2,45.6,42.2,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Cauliflower,Local / Hybrid,24/12/2026,24.6,31.1,29.4,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Beans,Local / Hybrid,24/12/2026,39.8,51.9,48.5,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Garlic,Local / Hybrid,24/12/2026,110.0,146.9,129.2,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Ginger(Green),Local / Hybrid,24/12/2026,48.3,64.8,58.2,2026-12-24
-Maharashtra,Mumbai,Vashi (Mumbai),Drumstick,Local / Hybrid,24/12/2026,50.8,69.8,60.1,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Tomato,Local / Hybrid,24/12/2026,17.9,22.5,19.9,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Onion,Local / Hybrid,24/12/2026,29.7,39.5,35.3,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Potato,Local / Hybrid,24/12/2026,20.6,26.8,24.9,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Brinjal,Local / Hybrid,24/12/2026,30.3,37.8,32.6,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,25.5,32.0,29.6,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Cabbage,Local / Hybrid,24/12/2026,16.8,21.6,19.5,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Carrot,Local / Hybrid,24/12/2026,31.4,41.3,38.2,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Green Chilli,Local / Hybrid,24/12/2026,37.4,51.8,44.7,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Capsicum,Local / Hybrid,24/12/2026,48.1,60.7,54.9,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Cauliflower,Local / Hybrid,24/12/2026,23.6,26.9,25.5,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Beans,Local / Hybrid,24/12/2026,53.2,67.2,58.0,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Garlic,Local / Hybrid,24/12/2026,86.6,107.5,100.8,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Ginger(Green),Local / Hybrid,24/12/2026,72.1,87.6,81.5,2026-12-24
-Maharashtra,Nagpur,Nagpur (Kalamna),Drumstick,Local / Hybrid,24/12/2026,57.0,70.0,61.5,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Tomato,Local / Hybrid,24/12/2026,25.4,33.3,28.7,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Onion,Local / Hybrid,24/12/2026,30.3,42.0,36.6,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Potato,Local / Hybrid,24/12/2026,25.6,33.0,28.7,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Brinjal,Local / Hybrid,24/12/2026,23.1,28.5,24.9,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,24.8,30.9,29.2,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Cabbage,Local / Hybrid,24/12/2026,13.1,16.6,15.8,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Carrot,Local / Hybrid,24/12/2026,39.3,48.1,42.3,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Green Chilli,Local / Hybrid,24/12/2026,32.2,42.2,36.6,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Capsicum,Local / Hybrid,24/12/2026,35.5,41.7,39.4,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Cauliflower,Local / Hybrid,24/12/2026,28.8,34.9,31.5,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Beans,Local / Hybrid,24/12/2026,35.7,46.3,40.2,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Garlic,Local / Hybrid,24/12/2026,101.5,130.4,111.2,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Ginger(Green),Local / Hybrid,24/12/2026,50.8,67.3,57.4,2026-12-24
-Maharashtra,Kolhapur,Kolhapur APMC,Drumstick,Local / Hybrid,24/12/2026,51.1,65.1,58.5,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Tomato,Local / Hybrid,24/12/2026,24.5,31.6,27.6,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Onion,Local / Hybrid,24/12/2026,26.2,35.8,31.4,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Potato,Local / Hybrid,24/12/2026,28.3,35.9,30.6,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Brinjal,Local / Hybrid,24/12/2026,26.8,32.5,29.3,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,32.0,41.4,38.9,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Cabbage,Local / Hybrid,24/12/2026,18.2,25.1,22.0,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Carrot,Local / Hybrid,24/12/2026,27.2,33.3,30.7,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Green Chilli,Local / Hybrid,24/12/2026,30.7,36.5,34.6,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Capsicum,Local / Hybrid,24/12/2026,38.4,50.2,43.4,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Cauliflower,Local / Hybrid,24/12/2026,20.2,24.6,23.3,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Beans,Local / Hybrid,24/12/2026,38.0,51.5,43.8,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Garlic,Local / Hybrid,24/12/2026,119.9,156.8,136.4,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Ginger(Green),Local / Hybrid,24/12/2026,66.5,76.9,72.3,2026-12-24
-Uttar Pradesh,Lucknow,Lucknow (Dubagga),Drumstick,Local / Hybrid,24/12/2026,47.2,61.4,54.2,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Tomato,Local / Hybrid,24/12/2026,17.5,20.4,19.3,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Onion,Local / Hybrid,24/12/2026,27.1,35.0,32.7,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Potato,Local / Hybrid,24/12/2026,23.8,32.2,29.0,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Brinjal,Local / Hybrid,24/12/2026,26.1,34.9,30.7,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,25.1,33.5,29.4,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Cabbage,Local / Hybrid,24/12/2026,19.1,24.2,21.6,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Carrot,Local / Hybrid,24/12/2026,32.5,42.6,39.1,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Green Chilli,Local / Hybrid,24/12/2026,44.3,58.9,50.0,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Capsicum,Local / Hybrid,24/12/2026,40.0,52.3,48.3,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Cauliflower,Local / Hybrid,24/12/2026,21.2,28.8,25.3,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Beans,Local / Hybrid,24/12/2026,36.0,41.6,39.5,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Garlic,Local / Hybrid,24/12/2026,104.9,132.2,115.8,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Ginger(Green),Local / Hybrid,24/12/2026,56.2,69.8,65.3,2026-12-24
-Uttar Pradesh,Varanasi,Varanasi (Paharia),Drumstick,Local / Hybrid,24/12/2026,45.4,56.1,49.2,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Tomato,Local / Hybrid,24/12/2026,25.5,33.5,28.6,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Onion,Local / Hybrid,24/12/2026,29.8,36.5,33.0,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Potato,Local / Hybrid,24/12/2026,18.2,22.2,21.0,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Brinjal,Local / Hybrid,24/12/2026,26.6,32.3,30.4,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,25.8,31.7,29.6,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Cabbage,Local / Hybrid,24/12/2026,17.6,23.0,20.8,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Carrot,Local / Hybrid,24/12/2026,24.3,32.3,29.3,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Green Chilli,Local / Hybrid,24/12/2026,30.9,41.8,37.6,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Capsicum,Local / Hybrid,24/12/2026,36.1,45.1,40.4,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Cauliflower,Local / Hybrid,24/12/2026,24.8,31.6,29.0,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Beans,Local / Hybrid,24/12/2026,35.4,43.4,39.4,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Garlic,Local / Hybrid,24/12/2026,114.2,141.2,123.3,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Ginger(Green),Local / Hybrid,24/12/2026,46.5,60.2,55.8,2026-12-24
-Uttar Pradesh,Agra,Agra APMC,Drumstick,Local / Hybrid,24/12/2026,48.5,67.0,58.1,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Tomato,Local / Hybrid,24/12/2026,22.5,27.7,26.2,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Onion,Local / Hybrid,24/12/2026,23.5,28.5,25.9,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Potato,Local / Hybrid,24/12/2026,25.5,33.8,28.9,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Brinjal,Local / Hybrid,24/12/2026,29.3,36.1,33.5,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,39.2,50.1,42.9,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Cabbage,Local / Hybrid,24/12/2026,20.8,27.3,23.5,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Carrot,Local / Hybrid,24/12/2026,33.9,42.6,38.8,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Green Chilli,Local / Hybrid,24/12/2026,40.2,52.8,47.8,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Capsicum,Local / Hybrid,24/12/2026,34.2,43.6,37.0,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Cauliflower,Local / Hybrid,24/12/2026,27.6,33.7,32.1,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Beans,Local / Hybrid,24/12/2026,39.2,53.5,45.5,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Garlic,Local / Hybrid,24/12/2026,99.8,138.5,119.5,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Ginger(Green),Local / Hybrid,24/12/2026,48.3,65.0,56.1,2026-12-24
-Uttar Pradesh,Kanpur,Kanpur (Chakeri),Drumstick,Local / Hybrid,24/12/2026,55.8,65.8,62.4,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Tomato,Local / Hybrid,24/12/2026,21.8,26.3,24.1,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Onion,Local / Hybrid,24/12/2026,24.1,32.3,28.1,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Potato,Local / Hybrid,24/12/2026,18.0,24.3,21.9,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Brinjal,Local / Hybrid,24/12/2026,24.5,28.7,26.8,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,38.6,49.5,42.0,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Cabbage,Local / Hybrid,24/12/2026,19.6,23.8,21.2,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Carrot,Local / Hybrid,24/12/2026,24.4,31.6,27.5,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Green Chilli,Local / Hybrid,24/12/2026,31.8,42.9,38.1,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Capsicum,Local / Hybrid,24/12/2026,35.4,41.0,38.2,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Cauliflower,Local / Hybrid,24/12/2026,26.4,33.4,29.0,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Beans,Local / Hybrid,24/12/2026,43.1,55.3,51.2,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Garlic,Local / Hybrid,24/12/2026,82.8,104.6,96.5,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Ginger(Green),Local / Hybrid,24/12/2026,63.9,86.7,73.9,2026-12-24
-Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Drumstick,Local / Hybrid,24/12/2026,45.2,57.7,52.9,2026-12-24
-Gujarat,Surat,Surat APMC,Tomato,Local / Hybrid,24/12/2026,23.7,30.3,26.9,2026-12-24
-Gujarat,Surat,Surat APMC,Onion,Local / Hybrid,24/12/2026,30.9,37.3,33.5,2026-12-24
-Gujarat,Surat,Surat APMC,Potato,Local / Hybrid,24/12/2026,23.7,27.6,25.6,2026-12-24
-Gujarat,Surat,Surat APMC,Brinjal,Local / Hybrid,24/12/2026,23.6,31.6,26.8,2026-12-24
-Gujarat,Surat,Surat APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,36.3,44.7,39.1,2026-12-24
-Gujarat,Surat,Surat APMC,Cabbage,Local / Hybrid,24/12/2026,16.9,20.6,19.3,2026-12-24
-Gujarat,Surat,Surat APMC,Carrot,Local / Hybrid,24/12/2026,24.5,32.0,27.8,2026-12-24
-Gujarat,Surat,Surat APMC,Green Chilli,Local / Hybrid,24/12/2026,39.2,48.4,43.2,2026-12-24
-Gujarat,Surat,Surat APMC,Capsicum,Local / Hybrid,24/12/2026,43.7,53.9,49.4,2026-12-24
-Gujarat,Surat,Surat APMC,Cauliflower,Local / Hybrid,24/12/2026,19.7,27.2,23.2,2026-12-24
-Gujarat,Surat,Surat APMC,Beans,Local / Hybrid,24/12/2026,41.1,53.3,46.4,2026-12-24
-Gujarat,Surat,Surat APMC,Garlic,Local / Hybrid,24/12/2026,95.9,117.0,104.3,2026-12-24
-Gujarat,Surat,Surat APMC,Ginger(Green),Local / Hybrid,24/12/2026,50.9,59.3,55.1,2026-12-24
-Gujarat,Surat,Surat APMC,Drumstick,Local / Hybrid,24/12/2026,42.3,55.3,47.8,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Tomato,Local / Hybrid,24/12/2026,25.2,33.9,29.9,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Onion,Local / Hybrid,24/12/2026,23.5,29.1,26.8,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Potato,Local / Hybrid,24/12/2026,25.3,32.6,29.0,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Brinjal,Local / Hybrid,24/12/2026,23.6,30.3,27.7,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,28.8,36.3,32.3,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Cabbage,Local / Hybrid,24/12/2026,14.3,17.0,15.9,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Carrot,Local / Hybrid,24/12/2026,31.7,41.7,37.4,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Green Chilli,Local / Hybrid,24/12/2026,44.7,53.3,48.8,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Capsicum,Local / Hybrid,24/12/2026,37.5,50.6,44.9,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Cauliflower,Local / Hybrid,24/12/2026,23.8,27.8,25.6,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Beans,Local / Hybrid,24/12/2026,41.2,53.5,45.7,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Garlic,Local / Hybrid,24/12/2026,85.5,118.7,100.9,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Ginger(Green),Local / Hybrid,24/12/2026,50.8,67.4,61.8,2026-12-24
-Gujarat,Rajkot,Rajkot APMC,Drumstick,Local / Hybrid,24/12/2026,54.8,75.9,64.8,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Tomato,Local / Hybrid,24/12/2026,19.9,28.1,23.9,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Onion,Local / Hybrid,24/12/2026,22.5,29.2,26.5,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Potato,Local / Hybrid,24/12/2026,26.1,34.6,29.9,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Brinjal,Local / Hybrid,24/12/2026,24.7,28.6,26.9,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,30.0,37.0,32.7,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Cabbage,Local / Hybrid,24/12/2026,14.5,19.0,17.0,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Carrot,Local / Hybrid,24/12/2026,31.3,37.2,35.0,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Green Chilli,Local / Hybrid,24/12/2026,32.4,39.3,36.3,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Capsicum,Local / Hybrid,24/12/2026,31.0,41.3,37.1,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Cauliflower,Local / Hybrid,24/12/2026,25.8,31.8,28.9,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Beans,Local / Hybrid,24/12/2026,49.0,64.1,55.9,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Garlic,Local / Hybrid,24/12/2026,88.8,117.5,103.4,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Ginger(Green),Local / Hybrid,24/12/2026,64.7,83.6,76.6,2026-12-24
-Tamil Nadu,Chennai,Koyambedu Market,Drumstick,Local / Hybrid,24/12/2026,39.2,49.4,42.4,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Tomato,Local / Hybrid,24/12/2026,26.9,32.4,29.1,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Onion,Local / Hybrid,24/12/2026,29.1,35.4,31.7,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Potato,Local / Hybrid,24/12/2026,20.0,26.8,23.2,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Brinjal,Local / Hybrid,24/12/2026,23.1,30.4,27.1,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,36.8,45.0,40.4,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Cabbage,Local / Hybrid,24/12/2026,14.7,20.7,17.7,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Carrot,Local / Hybrid,24/12/2026,33.7,41.4,36.7,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Green Chilli,Local / Hybrid,24/12/2026,37.1,51.1,44.1,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Capsicum,Local / Hybrid,24/12/2026,37.6,51.0,43.3,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Cauliflower,Local / Hybrid,24/12/2026,26.2,33.0,28.8,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Beans,Local / Hybrid,24/12/2026,50.7,58.1,54.9,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Garlic,Local / Hybrid,24/12/2026,118.6,143.2,135.4,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Ginger(Green),Local / Hybrid,24/12/2026,52.5,73.2,63.8,2026-12-24
-Tamil Nadu,Coimbatore,Coimbatore APMC,Drumstick,Local / Hybrid,24/12/2026,44.6,62.6,54.2,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Tomato,Local / Hybrid,24/12/2026,20.9,27.3,23.9,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Onion,Local / Hybrid,24/12/2026,27.3,36.2,31.1,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Potato,Local / Hybrid,24/12/2026,23.5,30.8,26.4,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Brinjal,Local / Hybrid,24/12/2026,23.9,28.7,27.1,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,30.2,37.9,34.0,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Cabbage,Local / Hybrid,24/12/2026,18.5,23.6,20.2,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Carrot,Local / Hybrid,24/12/2026,26.0,31.6,28.1,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Green Chilli,Local / Hybrid,24/12/2026,31.0,35.6,33.8,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Capsicum,Local / Hybrid,24/12/2026,43.4,53.9,46.7,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Cauliflower,Local / Hybrid,24/12/2026,28.2,34.6,31.9,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Beans,Local / Hybrid,24/12/2026,51.0,65.6,56.7,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Garlic,Local / Hybrid,24/12/2026,110.7,151.6,130.3,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Ginger(Green),Local / Hybrid,24/12/2026,69.1,89.0,76.2,2026-12-24
-Tamil Nadu,Madurai,Madurai APMC,Drumstick,Local / Hybrid,24/12/2026,56.5,68.0,62.8,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Tomato,Local / Hybrid,24/12/2026,17.9,23.9,20.4,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Onion,Local / Hybrid,24/12/2026,32.7,37.7,35.3,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Potato,Local / Hybrid,24/12/2026,17.6,23.0,20.4,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Brinjal,Local / Hybrid,24/12/2026,26.0,33.2,29.5,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,37.1,42.6,40.2,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Cabbage,Local / Hybrid,24/12/2026,13.3,18.7,16.0,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Carrot,Local / Hybrid,24/12/2026,33.4,42.2,40.0,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Green Chilli,Local / Hybrid,24/12/2026,36.1,46.5,41.6,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Capsicum,Local / Hybrid,24/12/2026,42.1,53.8,47.3,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Cauliflower,Local / Hybrid,24/12/2026,28.5,36.2,31.7,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Beans,Local / Hybrid,24/12/2026,44.7,61.6,53.4,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Garlic,Local / Hybrid,24/12/2026,95.2,113.2,106.3,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Ginger(Green),Local / Hybrid,24/12/2026,61.9,74.7,68.3,2026-12-24
-Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Drumstick,Local / Hybrid,24/12/2026,49.7,63.1,56.2,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Tomato,Local / Hybrid,24/12/2026,17.3,22.4,19.7,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Onion,Local / Hybrid,24/12/2026,31.2,38.4,34.9,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Potato,Local / Hybrid,24/12/2026,21.6,27.6,24.4,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Brinjal,Local / Hybrid,24/12/2026,21.9,26.8,25.2,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Bhindi(Ladies Finger),Local / Hybrid,24/12/2026,29.9,39.7,34.2,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Cabbage,Local / Hybrid,24/12/2026,18.8,23.4,20.4,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Carrot,Local / Hybrid,24/12/2026,26.0,32.5,28.6,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Green Chilli,Local / Hybrid,24/12/2026,41.6,58.5,50.4,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Capsicum,Local / Hybrid,24/12/2026,31.5,41.2,37.7,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Cauliflower,Local / Hybrid,24/12/2026,17.5,22.6,21.1,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Beans,Local / Hybrid,24/12/2026,55.4,68.4,59.7,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Garlic,Local / Hybrid,24/12/2026,81.3,101.5,96.1,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Ginger(Green),Local / Hybrid,24/12/2026,65.4,76.6,71.6,2026-12-24
-Madhya Pradesh,Bhopal,Bhopal (Karond),Drumstick,Local / Hybrid,24/12/2026,49.7,59.6,55.4,2026-12-24
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Tomato,Local / Hybrid,25/12/2026,23.9,28.4,26.2,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Onion,Local / Hybrid,25/12/2026,25.0,30.4,27.7,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Potato,Local / Hybrid,25/12/2026,21.2,25.7,23.9,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Brinjal,Local / Hybrid,25/12/2026,23.2,32.4,27.9,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,24.8,32.7,29.8,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Cabbage,Local / Hybrid,25/12/2026,18.0,21.9,20.6,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Carrot,Local / Hybrid,25/12/2026,29.4,38.8,33.5,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Green Chilli,Local / Hybrid,25/12/2026,40.8,54.3,49.3,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Capsicum,Local / Hybrid,25/12/2026,31.0,40.7,37.1,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Cauliflower,Local / Hybrid,25/12/2026,24.7,30.4,26.9,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Beans,Local / Hybrid,25/12/2026,46.2,59.3,50.8,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Garlic,Local / Hybrid,25/12/2026,81.6,104.9,93.0,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Ginger(Green),Local / Hybrid,25/12/2026,60.6,73.8,67.9,2026-12-25
+Karnataka,Bangalore,"Binny Mill (F&V), Bangalore",Drumstick,Local / Hybrid,25/12/2026,48.6,64.9,56.1,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Tomato,Local / Hybrid,25/12/2026,26.5,33.6,28.7,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Onion,Local / Hybrid,25/12/2026,31.8,41.6,36.2,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Potato,Local / Hybrid,25/12/2026,20.2,26.6,23.9,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Brinjal,Local / Hybrid,25/12/2026,23.0,28.8,26.6,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,28.3,34.0,30.9,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Cabbage,Local / Hybrid,25/12/2026,17.9,22.7,21.2,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Carrot,Local / Hybrid,25/12/2026,35.9,44.8,42.2,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Green Chilli,Local / Hybrid,25/12/2026,36.5,45.4,42.8,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Capsicum,Local / Hybrid,25/12/2026,37.2,47.4,41.3,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Cauliflower,Local / Hybrid,25/12/2026,24.5,32.8,29.7,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Beans,Local / Hybrid,25/12/2026,37.5,47.3,42.8,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Garlic,Local / Hybrid,25/12/2026,88.2,108.1,102.1,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Ginger(Green),Local / Hybrid,25/12/2026,55.9,70.7,66.3,2026-12-25
+Karnataka,Bangalore,Yeshwanthapura,Drumstick,Local / Hybrid,25/12/2026,36.6,46.4,43.7,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Tomato,Local / Hybrid,25/12/2026,23.8,33.0,28.5,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Onion,Local / Hybrid,25/12/2026,20.9,28.2,24.9,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Potato,Local / Hybrid,25/12/2026,21.3,26.7,23.5,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Brinjal,Local / Hybrid,25/12/2026,29.1,37.8,33.5,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,36.4,48.1,43.0,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Cabbage,Local / Hybrid,25/12/2026,13.9,18.2,16.8,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Carrot,Local / Hybrid,25/12/2026,36.4,42.4,39.3,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Green Chilli,Local / Hybrid,25/12/2026,36.3,42.9,40.6,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Capsicum,Local / Hybrid,25/12/2026,35.1,46.3,40.3,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Cauliflower,Local / Hybrid,25/12/2026,27.0,35.1,30.2,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Beans,Local / Hybrid,25/12/2026,34.7,46.4,40.0,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Garlic,Local / Hybrid,25/12/2026,116.5,156.3,133.6,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Ginger(Green),Local / Hybrid,25/12/2026,66.3,86.7,76.7,2026-12-25
+Karnataka,Belgaum,Belgaum APMC,Drumstick,Local / Hybrid,25/12/2026,53.7,68.1,60.2,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Tomato,Local / Hybrid,25/12/2026,20.5,24.5,22.5,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Onion,Local / Hybrid,25/12/2026,28.6,36.7,31.9,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Potato,Local / Hybrid,25/12/2026,26.0,35.9,30.8,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Brinjal,Local / Hybrid,25/12/2026,24.4,31.2,27.9,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,36.8,44.3,40.9,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Cabbage,Local / Hybrid,25/12/2026,14.2,20.1,17.2,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Carrot,Local / Hybrid,25/12/2026,27.6,35.4,33.2,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Green Chilli,Local / Hybrid,25/12/2026,44.5,55.1,49.8,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Capsicum,Local / Hybrid,25/12/2026,49.2,63.8,54.4,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Cauliflower,Local / Hybrid,25/12/2026,21.8,26.4,24.8,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Beans,Local / Hybrid,25/12/2026,48.8,61.5,55.8,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Garlic,Local / Hybrid,25/12/2026,88.6,120.7,106.1,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Ginger(Green),Local / Hybrid,25/12/2026,62.1,78.2,71.8,2026-12-25
+Karnataka,Belgaum,Chikodi APMC,Drumstick,Local / Hybrid,25/12/2026,49.4,65.9,56.5,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Tomato,Local / Hybrid,25/12/2026,22.7,32.2,27.5,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Onion,Local / Hybrid,25/12/2026,32.8,38.4,35.8,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Potato,Local / Hybrid,25/12/2026,19.9,26.7,23.3,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Brinjal,Local / Hybrid,25/12/2026,20.0,25.6,22.9,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,37.5,46.7,41.3,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Cabbage,Local / Hybrid,25/12/2026,18.1,22.2,19.9,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Carrot,Local / Hybrid,25/12/2026,29.6,37.8,35.6,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Green Chilli,Local / Hybrid,25/12/2026,42.7,54.0,51.0,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Capsicum,Local / Hybrid,25/12/2026,41.2,52.8,45.5,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Cauliflower,Local / Hybrid,25/12/2026,21.6,26.5,25.0,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Beans,Local / Hybrid,25/12/2026,46.4,59.5,54.6,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Garlic,Local / Hybrid,25/12/2026,116.2,155.1,133.6,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Ginger(Green),Local / Hybrid,25/12/2026,68.4,91.7,81.3,2026-12-25
+Karnataka,Hubli,Hubli (Amargol),Drumstick,Local / Hybrid,25/12/2026,51.2,69.0,59.9,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Tomato,Local / Hybrid,25/12/2026,18.1,25.3,21.8,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Onion,Local / Hybrid,25/12/2026,23.6,30.7,26.8,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Potato,Local / Hybrid,25/12/2026,22.6,28.4,25.5,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Brinjal,Local / Hybrid,25/12/2026,21.7,25.7,23.7,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,40.6,50.7,43.8,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Cabbage,Local / Hybrid,25/12/2026,14.2,19.7,17.0,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Carrot,Local / Hybrid,25/12/2026,25.2,29.8,28.0,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Green Chilli,Local / Hybrid,25/12/2026,37.8,47.4,42.7,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Capsicum,Local / Hybrid,25/12/2026,40.1,52.0,44.1,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Cauliflower,Local / Hybrid,25/12/2026,28.8,36.0,31.3,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Beans,Local / Hybrid,25/12/2026,35.7,47.7,41.8,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Garlic,Local / Hybrid,25/12/2026,117.1,149.7,140.2,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Ginger(Green),Local / Hybrid,25/12/2026,71.2,91.1,83.1,2026-12-25
+Karnataka,Mysore,Mysore (Bandipalya),Drumstick,Local / Hybrid,25/12/2026,54.9,68.7,61.1,2026-12-25
+Karnataka,Kolar,Kolar APMC,Tomato,Local / Hybrid,25/12/2026,20.7,28.5,24.2,2026-12-25
+Karnataka,Kolar,Kolar APMC,Onion,Local / Hybrid,25/12/2026,34.4,41.3,38.5,2026-12-25
+Karnataka,Kolar,Kolar APMC,Potato,Local / Hybrid,25/12/2026,24.9,32.8,28.6,2026-12-25
+Karnataka,Kolar,Kolar APMC,Brinjal,Local / Hybrid,25/12/2026,21.7,26.6,24.4,2026-12-25
+Karnataka,Kolar,Kolar APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.9,43.2,39.9,2026-12-25
+Karnataka,Kolar,Kolar APMC,Cabbage,Local / Hybrid,25/12/2026,16.3,19.6,18.1,2026-12-25
+Karnataka,Kolar,Kolar APMC,Carrot,Local / Hybrid,25/12/2026,25.7,32.8,29.2,2026-12-25
+Karnataka,Kolar,Kolar APMC,Green Chilli,Local / Hybrid,25/12/2026,46.5,59.6,52.3,2026-12-25
+Karnataka,Kolar,Kolar APMC,Capsicum,Local / Hybrid,25/12/2026,42.8,56.2,51.9,2026-12-25
+Karnataka,Kolar,Kolar APMC,Cauliflower,Local / Hybrid,25/12/2026,19.4,27.1,23.0,2026-12-25
+Karnataka,Kolar,Kolar APMC,Beans,Local / Hybrid,25/12/2026,36.7,44.2,41.6,2026-12-25
+Karnataka,Kolar,Kolar APMC,Garlic,Local / Hybrid,25/12/2026,104.5,144.7,123.7,2026-12-25
+Karnataka,Kolar,Kolar APMC,Ginger(Green),Local / Hybrid,25/12/2026,56.8,73.3,66.3,2026-12-25
+Karnataka,Kolar,Kolar APMC,Drumstick,Local / Hybrid,25/12/2026,40.8,53.1,47.8,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Tomato,Local / Hybrid,25/12/2026,24.5,30.8,27.9,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Onion,Local / Hybrid,25/12/2026,22.6,28.9,25.0,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Potato,Local / Hybrid,25/12/2026,21.2,29.2,25.4,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Brinjal,Local / Hybrid,25/12/2026,21.7,26.4,24.3,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,31.2,36.6,34.7,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Cabbage,Local / Hybrid,25/12/2026,15.8,22.1,19.2,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Carrot,Local / Hybrid,25/12/2026,32.9,41.2,36.0,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Green Chilli,Local / Hybrid,25/12/2026,32.6,40.7,36.5,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Capsicum,Local / Hybrid,25/12/2026,31.4,42.1,36.6,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Cauliflower,Local / Hybrid,25/12/2026,23.9,30.1,28.3,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Beans,Local / Hybrid,25/12/2026,35.5,47.5,43.1,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Garlic,Local / Hybrid,25/12/2026,101.5,128.1,115.3,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Ginger(Green),Local / Hybrid,25/12/2026,62.3,76.2,71.0,2026-12-25
+Karnataka,Shimoga,Shimoga APMC,Drumstick,Local / Hybrid,25/12/2026,51.6,60.8,56.9,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Tomato,Local / Hybrid,25/12/2026,18.8,26.3,22.9,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Onion,Local / Hybrid,25/12/2026,31.8,42.2,36.5,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Potato,Local / Hybrid,25/12/2026,23.5,29.2,25.5,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Brinjal,Local / Hybrid,25/12/2026,20.7,25.5,22.5,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.2,40.3,37.1,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Cabbage,Local / Hybrid,25/12/2026,14.6,18.8,16.7,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Carrot,Local / Hybrid,25/12/2026,35.5,48.4,42.5,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Green Chilli,Local / Hybrid,25/12/2026,35.4,47.5,41.6,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Capsicum,Local / Hybrid,25/12/2026,45.3,53.7,49.3,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Cauliflower,Local / Hybrid,25/12/2026,21.1,28.0,24.8,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Beans,Local / Hybrid,25/12/2026,45.9,58.5,52.4,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Garlic,Local / Hybrid,25/12/2026,129.9,155.3,141.9,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Ginger(Green),Local / Hybrid,25/12/2026,60.2,76.8,70.0,2026-12-25
+Maharashtra,Pune,Pune (Gultekdi),Drumstick,Local / Hybrid,25/12/2026,53.6,67.7,59.7,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Tomato,Local / Hybrid,25/12/2026,25.5,32.9,29.4,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Onion,Local / Hybrid,25/12/2026,25.2,30.4,28.8,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Potato,Local / Hybrid,25/12/2026,21.0,25.6,22.9,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Brinjal,Local / Hybrid,25/12/2026,26.4,36.5,32.1,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.5,40.4,37.9,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Cabbage,Local / Hybrid,25/12/2026,21.5,25.5,23.3,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Carrot,Local / Hybrid,25/12/2026,34.9,42.7,38.9,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Green Chilli,Local / Hybrid,25/12/2026,30.5,38.9,36.9,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Capsicum,Local / Hybrid,25/12/2026,44.4,56.1,52.3,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Cauliflower,Local / Hybrid,25/12/2026,28.6,33.1,30.8,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Beans,Local / Hybrid,25/12/2026,47.7,62.1,55.2,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Garlic,Local / Hybrid,25/12/2026,119.5,159.4,137.5,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Ginger(Green),Local / Hybrid,25/12/2026,49.5,64.1,57.5,2026-12-25
+Maharashtra,Nashik,Lasalgaon APMC,Drumstick,Local / Hybrid,25/12/2026,38.5,50.5,43.3,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Tomato,Local / Hybrid,25/12/2026,20.7,26.9,25.1,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Onion,Local / Hybrid,25/12/2026,33.1,42.7,38.3,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Potato,Local / Hybrid,25/12/2026,22.4,27.0,24.2,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Brinjal,Local / Hybrid,25/12/2026,22.4,28.8,25.0,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,24.8,32.9,28.9,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Cabbage,Local / Hybrid,25/12/2026,20.8,23.9,22.7,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Carrot,Local / Hybrid,25/12/2026,29.0,39.6,34.5,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Green Chilli,Local / Hybrid,25/12/2026,46.1,58.2,50.7,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Capsicum,Local / Hybrid,25/12/2026,43.5,56.1,49.7,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Cauliflower,Local / Hybrid,25/12/2026,22.3,30.8,26.2,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Beans,Local / Hybrid,25/12/2026,44.1,57.0,52.5,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Garlic,Local / Hybrid,25/12/2026,78.7,98.4,93.0,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Ginger(Green),Local / Hybrid,25/12/2026,59.3,72.5,68.6,2026-12-25
+Maharashtra,Nashik,Pimpalgaon APMC,Drumstick,Local / Hybrid,25/12/2026,42.7,54.8,51.0,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Tomato,Local / Hybrid,25/12/2026,23.9,29.8,26.5,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Onion,Local / Hybrid,25/12/2026,30.5,42.7,37.1,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Potato,Local / Hybrid,25/12/2026,23.0,29.0,27.4,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Brinjal,Local / Hybrid,25/12/2026,26.2,34.1,31.3,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,24.5,34.1,28.9,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Cabbage,Local / Hybrid,25/12/2026,12.5,16.8,15.2,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Carrot,Local / Hybrid,25/12/2026,34.2,42.5,38.0,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Green Chilli,Local / Hybrid,25/12/2026,40.2,56.7,48.8,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Capsicum,Local / Hybrid,25/12/2026,33.6,41.9,38.9,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Cauliflower,Local / Hybrid,25/12/2026,22.9,26.4,25.1,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Beans,Local / Hybrid,25/12/2026,44.7,57.5,49.0,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Garlic,Local / Hybrid,25/12/2026,88.3,116.7,105.5,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Ginger(Green),Local / Hybrid,25/12/2026,68.7,85.0,74.7,2026-12-25
+Maharashtra,Mumbai,Vashi (Mumbai),Drumstick,Local / Hybrid,25/12/2026,46.4,61.5,56.6,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Tomato,Local / Hybrid,25/12/2026,24.0,31.6,26.8,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Onion,Local / Hybrid,25/12/2026,30.3,36.6,33.4,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Potato,Local / Hybrid,25/12/2026,22.3,30.2,25.7,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Brinjal,Local / Hybrid,25/12/2026,19.5,26.6,23.7,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,28.9,36.0,32.5,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Cabbage,Local / Hybrid,25/12/2026,18.7,22.4,21.1,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Carrot,Local / Hybrid,25/12/2026,35.4,45.9,41.2,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Green Chilli,Local / Hybrid,25/12/2026,40.3,47.1,44.0,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Capsicum,Local / Hybrid,25/12/2026,48.0,62.1,53.7,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Cauliflower,Local / Hybrid,25/12/2026,21.8,27.9,26.5,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Beans,Local / Hybrid,25/12/2026,55.0,65.0,59.8,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Garlic,Local / Hybrid,25/12/2026,103.8,131.5,119.0,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Ginger(Green),Local / Hybrid,25/12/2026,70.0,95.5,83.4,2026-12-25
+Maharashtra,Nagpur,Nagpur (Kalamna),Drumstick,Local / Hybrid,25/12/2026,37.4,48.7,41.7,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Tomato,Local / Hybrid,25/12/2026,19.5,27.5,23.7,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Onion,Local / Hybrid,25/12/2026,32.2,41.1,38.7,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Potato,Local / Hybrid,25/12/2026,20.6,27.7,23.6,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Brinjal,Local / Hybrid,25/12/2026,24.3,31.0,28.1,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,26.4,35.4,30.2,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Cabbage,Local / Hybrid,25/12/2026,13.5,17.0,15.8,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Carrot,Local / Hybrid,25/12/2026,27.5,35.4,33.4,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Green Chilli,Local / Hybrid,25/12/2026,35.1,46.6,39.8,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Capsicum,Local / Hybrid,25/12/2026,44.2,55.6,50.8,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Cauliflower,Local / Hybrid,25/12/2026,22.5,28.3,24.6,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Beans,Local / Hybrid,25/12/2026,37.8,45.9,41.1,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Garlic,Local / Hybrid,25/12/2026,96.1,133.3,113.7,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Ginger(Green),Local / Hybrid,25/12/2026,56.0,75.4,64.5,2026-12-25
+Maharashtra,Kolhapur,Kolhapur APMC,Drumstick,Local / Hybrid,25/12/2026,51.5,67.3,62.6,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Tomato,Local / Hybrid,25/12/2026,17.8,23.8,20.5,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Onion,Local / Hybrid,25/12/2026,24.0,30.0,26.1,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Potato,Local / Hybrid,25/12/2026,24.9,31.8,27.9,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Brinjal,Local / Hybrid,25/12/2026,25.8,32.8,28.5,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.3,41.2,35.8,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Cabbage,Local / Hybrid,25/12/2026,15.3,19.0,17.4,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Carrot,Local / Hybrid,25/12/2026,25.4,34.0,29.6,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Green Chilli,Local / Hybrid,25/12/2026,43.7,61.3,52.5,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Capsicum,Local / Hybrid,25/12/2026,37.1,46.4,41.7,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Cauliflower,Local / Hybrid,25/12/2026,21.3,28.8,25.5,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Beans,Local / Hybrid,25/12/2026,48.8,61.5,58.0,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Garlic,Local / Hybrid,25/12/2026,100.2,133.9,118.0,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Ginger(Green),Local / Hybrid,25/12/2026,60.8,77.7,71.1,2026-12-25
+Uttar Pradesh,Lucknow,Lucknow (Dubagga),Drumstick,Local / Hybrid,25/12/2026,44.1,58.4,53.0,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Tomato,Local / Hybrid,25/12/2026,18.0,23.8,20.8,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Onion,Local / Hybrid,25/12/2026,24.8,33.4,29.7,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Potato,Local / Hybrid,25/12/2026,19.7,22.6,21.4,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Brinjal,Local / Hybrid,25/12/2026,24.9,30.6,27.3,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,39.0,49.8,42.6,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Cabbage,Local / Hybrid,25/12/2026,16.9,22.7,20.0,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Carrot,Local / Hybrid,25/12/2026,32.9,45.2,40.1,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Green Chilli,Local / Hybrid,25/12/2026,33.6,42.9,37.1,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Capsicum,Local / Hybrid,25/12/2026,35.5,40.6,38.2,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Cauliflower,Local / Hybrid,25/12/2026,21.3,27.5,23.8,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Beans,Local / Hybrid,25/12/2026,43.4,59.3,50.8,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Garlic,Local / Hybrid,25/12/2026,80.0,102.7,96.9,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Ginger(Green),Local / Hybrid,25/12/2026,62.7,88.6,76.2,2026-12-25
+Uttar Pradesh,Varanasi,Varanasi (Paharia),Drumstick,Local / Hybrid,25/12/2026,48.4,62.4,58.5,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Tomato,Local / Hybrid,25/12/2026,23.5,31.7,27.9,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Onion,Local / Hybrid,25/12/2026,28.0,37.7,33.6,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Potato,Local / Hybrid,25/12/2026,18.4,23.4,21.4,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Brinjal,Local / Hybrid,25/12/2026,28.9,37.9,34.3,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,26.5,35.1,31.1,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Cabbage,Local / Hybrid,25/12/2026,16.5,19.9,18.3,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Carrot,Local / Hybrid,25/12/2026,37.1,44.6,41.1,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Green Chilli,Local / Hybrid,25/12/2026,30.5,39.3,36.9,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Capsicum,Local / Hybrid,25/12/2026,45.6,60.0,52.4,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Cauliflower,Local / Hybrid,25/12/2026,26.5,36.8,31.4,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Beans,Local / Hybrid,25/12/2026,50.8,60.3,55.3,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Garlic,Local / Hybrid,25/12/2026,106.3,137.8,128.2,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Ginger(Green),Local / Hybrid,25/12/2026,60.6,78.3,68.9,2026-12-25
+Uttar Pradesh,Agra,Agra APMC,Drumstick,Local / Hybrid,25/12/2026,47.2,60.4,55.2,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Tomato,Local / Hybrid,25/12/2026,18.2,24.2,20.7,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Onion,Local / Hybrid,25/12/2026,32.0,42.4,37.4,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Potato,Local / Hybrid,25/12/2026,28.1,32.7,31.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Brinjal,Local / Hybrid,25/12/2026,24.5,32.5,28.3,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,30.0,36.1,33.9,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Cabbage,Local / Hybrid,25/12/2026,13.2,16.9,16.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Carrot,Local / Hybrid,25/12/2026,36.6,45.2,40.1,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Green Chilli,Local / Hybrid,25/12/2026,34.0,42.6,37.9,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Capsicum,Local / Hybrid,25/12/2026,42.6,51.6,49.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Cauliflower,Local / Hybrid,25/12/2026,26.4,34.6,30.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Beans,Local / Hybrid,25/12/2026,41.6,51.6,46.9,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Garlic,Local / Hybrid,25/12/2026,90.7,128.2,109.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Ginger(Green),Local / Hybrid,25/12/2026,59.0,68.9,64.0,2026-12-25
+Uttar Pradesh,Kanpur,Kanpur (Chakeri),Drumstick,Local / Hybrid,25/12/2026,51.5,72.9,62.7,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Tomato,Local / Hybrid,25/12/2026,21.8,28.2,25.0,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Onion,Local / Hybrid,25/12/2026,35.0,45.0,38.7,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Potato,Local / Hybrid,25/12/2026,19.3,24.9,23.1,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Brinjal,Local / Hybrid,25/12/2026,23.4,28.0,26.4,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,40.5,51.1,44.2,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Cabbage,Local / Hybrid,25/12/2026,14.8,20.5,17.8,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Carrot,Local / Hybrid,25/12/2026,33.9,47.5,40.5,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Green Chilli,Local / Hybrid,25/12/2026,36.9,48.0,41.5,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Capsicum,Local / Hybrid,25/12/2026,33.7,41.2,38.5,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Cauliflower,Local / Hybrid,25/12/2026,22.5,28.1,25.9,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Beans,Local / Hybrid,25/12/2026,47.1,62.1,52.8,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Garlic,Local / Hybrid,25/12/2026,81.0,105.9,96.8,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Ginger(Green),Local / Hybrid,25/12/2026,60.6,69.9,65.8,2026-12-25
+Gujarat,Ahmedabad,Ahmedabad (Jamalpur),Drumstick,Local / Hybrid,25/12/2026,50.0,61.7,56.0,2026-12-25
+Gujarat,Surat,Surat APMC,Tomato,Local / Hybrid,25/12/2026,17.6,22.6,20.3,2026-12-25
+Gujarat,Surat,Surat APMC,Onion,Local / Hybrid,25/12/2026,22.0,28.6,25.4,2026-12-25
+Gujarat,Surat,Surat APMC,Potato,Local / Hybrid,25/12/2026,19.9,27.9,23.7,2026-12-25
+Gujarat,Surat,Surat APMC,Brinjal,Local / Hybrid,25/12/2026,29.3,39.7,34.1,2026-12-25
+Gujarat,Surat,Surat APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,29.7,39.4,34.5,2026-12-25
+Gujarat,Surat,Surat APMC,Cabbage,Local / Hybrid,25/12/2026,16.4,20.6,19.4,2026-12-25
+Gujarat,Surat,Surat APMC,Carrot,Local / Hybrid,25/12/2026,34.7,43.3,40.2,2026-12-25
+Gujarat,Surat,Surat APMC,Green Chilli,Local / Hybrid,25/12/2026,44.2,58.6,50.9,2026-12-25
+Gujarat,Surat,Surat APMC,Capsicum,Local / Hybrid,25/12/2026,45.1,51.5,48.9,2026-12-25
+Gujarat,Surat,Surat APMC,Cauliflower,Local / Hybrid,25/12/2026,20.0,23.2,21.6,2026-12-25
+Gujarat,Surat,Surat APMC,Beans,Local / Hybrid,25/12/2026,37.6,51.9,45.6,2026-12-25
+Gujarat,Surat,Surat APMC,Garlic,Local / Hybrid,25/12/2026,85.5,99.4,92.7,2026-12-25
+Gujarat,Surat,Surat APMC,Ginger(Green),Local / Hybrid,25/12/2026,66.0,83.9,76.0,2026-12-25
+Gujarat,Surat,Surat APMC,Drumstick,Local / Hybrid,25/12/2026,58.9,67.7,64.1,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Tomato,Local / Hybrid,25/12/2026,25.7,31.5,28.2,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Onion,Local / Hybrid,25/12/2026,32.3,43.6,37.6,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Potato,Local / Hybrid,25/12/2026,28.1,36.7,31.2,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Brinjal,Local / Hybrid,25/12/2026,28.6,39.6,34.0,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,29.0,37.4,32.8,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Cabbage,Local / Hybrid,25/12/2026,14.4,19.6,16.7,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Carrot,Local / Hybrid,25/12/2026,31.0,42.5,37.5,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Green Chilli,Local / Hybrid,25/12/2026,38.1,51.5,43.8,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Capsicum,Local / Hybrid,25/12/2026,32.9,41.5,36.4,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Cauliflower,Local / Hybrid,25/12/2026,27.2,35.8,31.3,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Beans,Local / Hybrid,25/12/2026,33.9,46.7,39.9,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Garlic,Local / Hybrid,25/12/2026,110.3,125.6,118.8,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Ginger(Green),Local / Hybrid,25/12/2026,66.5,77.9,71.7,2026-12-25
+Gujarat,Rajkot,Rajkot APMC,Drumstick,Local / Hybrid,25/12/2026,43.8,53.5,49.5,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Tomato,Local / Hybrid,25/12/2026,20.6,27.6,23.5,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Onion,Local / Hybrid,25/12/2026,31.5,38.7,36.3,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Potato,Local / Hybrid,25/12/2026,22.2,30.7,26.7,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Brinjal,Local / Hybrid,25/12/2026,23.9,33.6,29.1,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.8,45.4,40.0,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Cabbage,Local / Hybrid,25/12/2026,15.6,19.7,17.3,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Carrot,Local / Hybrid,25/12/2026,26.1,33.5,28.5,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Green Chilli,Local / Hybrid,25/12/2026,33.9,44.1,39.9,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Capsicum,Local / Hybrid,25/12/2026,46.7,57.9,52.7,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Cauliflower,Local / Hybrid,25/12/2026,26.9,35.2,31.1,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Beans,Local / Hybrid,25/12/2026,47.2,56.0,50.8,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Garlic,Local / Hybrid,25/12/2026,91.1,119.9,105.3,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Ginger(Green),Local / Hybrid,25/12/2026,61.3,82.9,71.2,2026-12-25
+Tamil Nadu,Chennai,Koyambedu Market,Drumstick,Local / Hybrid,25/12/2026,36.4,46.5,43.2,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Tomato,Local / Hybrid,25/12/2026,20.3,24.8,22.1,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Onion,Local / Hybrid,25/12/2026,21.7,28.8,25.5,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Potato,Local / Hybrid,25/12/2026,22.1,27.3,25.3,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Brinjal,Local / Hybrid,25/12/2026,21.5,27.3,24.4,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,30.6,39.6,36.0,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Cabbage,Local / Hybrid,25/12/2026,19.8,24.4,22.4,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Carrot,Local / Hybrid,25/12/2026,25.6,31.6,28.0,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Green Chilli,Local / Hybrid,25/12/2026,34.3,46.3,40.1,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Capsicum,Local / Hybrid,25/12/2026,34.8,44.1,38.0,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Cauliflower,Local / Hybrid,25/12/2026,25.8,32.9,28.4,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Beans,Local / Hybrid,25/12/2026,38.8,52.3,44.9,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Garlic,Local / Hybrid,25/12/2026,89.1,110.6,96.4,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Ginger(Green),Local / Hybrid,25/12/2026,60.0,79.7,69.1,2026-12-25
+Tamil Nadu,Coimbatore,Coimbatore APMC,Drumstick,Local / Hybrid,25/12/2026,54.0,72.0,62.0,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Tomato,Local / Hybrid,25/12/2026,25.6,29.3,27.6,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Onion,Local / Hybrid,25/12/2026,30.3,40.3,36.2,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Potato,Local / Hybrid,25/12/2026,23.7,30.8,28.1,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Brinjal,Local / Hybrid,25/12/2026,24.9,32.0,29.3,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,32.2,39.2,34.7,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Cabbage,Local / Hybrid,25/12/2026,19.3,24.8,22.4,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Carrot,Local / Hybrid,25/12/2026,23.3,31.2,27.4,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Green Chilli,Local / Hybrid,25/12/2026,44.5,56.5,52.4,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Capsicum,Local / Hybrid,25/12/2026,46.9,56.9,53.8,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Cauliflower,Local / Hybrid,25/12/2026,27.0,34.3,29.1,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Beans,Local / Hybrid,25/12/2026,44.5,56.5,51.3,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Garlic,Local / Hybrid,25/12/2026,90.7,112.9,98.2,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Ginger(Green),Local / Hybrid,25/12/2026,66.1,86.1,77.1,2026-12-25
+Tamil Nadu,Madurai,Madurai APMC,Drumstick,Local / Hybrid,25/12/2026,38.3,53.3,45.6,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Tomato,Local / Hybrid,25/12/2026,21.8,27.9,24.8,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Onion,Local / Hybrid,25/12/2026,32.7,40.0,38.0,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Potato,Local / Hybrid,25/12/2026,18.9,24.2,21.1,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Brinjal,Local / Hybrid,25/12/2026,27.1,35.5,31.0,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,25.6,34.1,30.5,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Cabbage,Local / Hybrid,25/12/2026,19.5,25.4,21.6,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Carrot,Local / Hybrid,25/12/2026,30.4,42.3,35.9,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Green Chilli,Local / Hybrid,25/12/2026,36.2,43.2,40.8,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Capsicum,Local / Hybrid,25/12/2026,40.0,54.6,47.3,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Cauliflower,Local / Hybrid,25/12/2026,26.8,35.4,30.6,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Beans,Local / Hybrid,25/12/2026,39.3,51.7,46.2,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Garlic,Local / Hybrid,25/12/2026,110.3,135.6,119.0,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Ginger(Green),Local / Hybrid,25/12/2026,60.8,79.9,70.1,2026-12-25
+Madhya Pradesh,Indore,Indore (Devi Ahilyabai),Drumstick,Local / Hybrid,25/12/2026,51.6,64.4,58.8,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Tomato,Local / Hybrid,25/12/2026,18.6,24.3,22.6,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Onion,Local / Hybrid,25/12/2026,28.6,36.8,34.6,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Potato,Local / Hybrid,25/12/2026,19.2,24.9,21.9,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Brinjal,Local / Hybrid,25/12/2026,25.4,34.4,29.8,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Bhindi(Ladies Finger),Local / Hybrid,25/12/2026,26.7,33.0,30.7,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Cabbage,Local / Hybrid,25/12/2026,20.0,25.2,23.2,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Carrot,Local / Hybrid,25/12/2026,30.1,37.6,34.5,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Green Chilli,Local / Hybrid,25/12/2026,32.2,41.9,36.1,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Capsicum,Local / Hybrid,25/12/2026,35.7,42.0,39.7,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Cauliflower,Local / Hybrid,25/12/2026,26.0,34.1,29.7,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Beans,Local / Hybrid,25/12/2026,37.4,49.8,44.7,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Garlic,Local / Hybrid,25/12/2026,97.8,120.4,112.2,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Ginger(Green),Local / Hybrid,25/12/2026,48.1,64.6,55.4,2026-12-25
+Madhya Pradesh,Bhopal,Bhopal (Karond),Drumstick,Local / Hybrid,25/12/2026,51.7,64.9,56.7,2026-12-25
